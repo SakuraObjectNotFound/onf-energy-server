@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 object not found
+# SPDX-License-Identifier: MIT
+
+spring:
+  datasource:
+    url: ${ONF_DB_URL}
+    username: ${ONF_DB_USER}
+    password: ${ONF_DB_PASSWORD}
+onfenergy:
+  tenant: ${ONF_TENANT_ID:1}
+  operator: ${ONF_OPERATOR_TOKEN}
+  viewer: ${ONF_VIEWER_TOKEN:}
+  inspector: ${ONF_INSPECTOR_TOKEN:}
+  ingest: ${ONF_INGEST_TOKEN:}
+  telemetry:
+    store: tdengine
+    url: ${ONF_TD_URL}
+    database: ${ONF_TD_DATABASE:onfenergy}
+    username: ${ONF_TD_USER}
+    password: ${ONF_TD_PASSWORD}

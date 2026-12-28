@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 object not found
+# SPDX-License-Identifier: MIT
+
+version = 1
+
+# Keep structured data, binary assets and released migrations byte-compatible.
+[[annotations]]
+path = [
+    "src/main/resources/db/migration/V1__operations.sql",
+    "src/main/resources/db/migration/V2__telemetry.sql",
+    "src/main/resources/db/migration/V3__market.sql",
+    "src/main/resources/db/migration/V4__incident_history.sql",
+    "src/main/resources/db/migration/V5__telemetry_lookup.sql",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 object not found"
+SPDX-License-Identifier = "MIT"

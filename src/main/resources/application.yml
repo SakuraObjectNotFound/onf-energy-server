@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 object not found
+# SPDX-License-Identifier: MIT
+
+server:
+  address: 127.0.0.1
+  port: ${ONF_PORT:8710}
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  profiles:
+    default: demo
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+      fail-on-unknown-properties: true
+  datasource:
+    url: jdbc:h2:mem:onfenergy;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+  flyway:
+    clean-disabled: true
+onfenergy:
+  telemetry:
+    store: jdbc
